@@ -1,0 +1,11 @@
+[package]
+name = "plume"
+version = "0.1.0"
+edition = "2021"
+description = "What each ability put on the map and achieved."
+repository = "https://github.com/hawk-2/plume"
+publish = false
+
+[dependencies]
+perch = { git = "https://github.com/hawk-2/perch" }
+serde_json = "1"
